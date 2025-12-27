@@ -2,6 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/ekop1379/public_html/
-    - /usr/local/bin/npm install
-    - /usr/local/bin/npm run build
+    # Hapus baris npm install dan npm build
     - /bin/cp -R dist/* $DEPLOYPATH
